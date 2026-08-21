@@ -1,0 +1,23 @@
+const subtitle = document.getElementById('inputSubtitle').value;
+            const yesText = document.getElementById('inputYesText').value;
+            const successTitle = document.getElementById('inputSuccessTitle').value;
+
+            if (badge) document.getElementById('badgeText').innerText = badge;
+            if (question) document.getElementById('questionTitle').innerText = question;
+            if (subtitle) document.getElementById('questionSubtitle').innerText = subtitle;
+            if (yesText) document.getElementById('yesBtnText').innerText = yesText;
+            if (successTitle) document.getElementById('successTitle').innerText = successTitle;
+
+            closeCustomizer();
+        }
+
+        // Close dropdowns on outside click
+        window.onclick = function(e) {
+            if (!e.target.closest('#themeToggleBtn') && !e.target.closest('#themeMenu')) {
+                document.getElementById('themeMenu').classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
+```
